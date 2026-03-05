@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "greeks",
+      "name": "Greeks & Dynamic Hedging",
+      "short_description": "Visualize Delta, Gamma, Theta, Vega, and Rho as functions of spot price and time. Simulate dynamic delta-hedging and understand P&L attribution.",
+      "task": "risk",
+      "subcategory": "hedging",
+      "tags": ["greeks", "delta-hedging", "risk-management"],
+      "year_introduced": 1973,
+      "key_paper": "Black & Scholes (1973)",
+      "complexity": "intermediate",
+      "use_cases": ["Risk management", "Hedging strategy", "P&L decomposition"],
+      "related_models": ["black-scholes", "strategy-lab"]
+    }
+  ]
+}
